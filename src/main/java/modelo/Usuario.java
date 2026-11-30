@@ -2,12 +2,17 @@ package modelo;
 
 import jakarta.persistence.*;
 import java.util.Date;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 
 @Entity
 public class Usuario {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     protected int idUsuario;
+    
     protected String nombre;
     protected String codigoEmpleado;
     protected String rfc;
@@ -18,7 +23,7 @@ public class Usuario {
     protected String nombreUsuario;
     protected String contrasena;
     protected String tipoUsuario;
-
+    
     public void iniciarSesion() {}
     public void cerrarSesion() {}
     public void recuperarContrasena() {}
