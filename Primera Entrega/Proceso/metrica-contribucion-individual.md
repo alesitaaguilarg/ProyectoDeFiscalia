@@ -44,7 +44,7 @@ Cada tarea debe tener una **evidencia verificable**: un commit, un *pull request
 | Medina Pacheco Andrea Ruby | 3, 10 | | |
 | Aguilar Gurubel Alejandra | 9 | | |
 | Angulo Espadas Ana Valentina | 6 | | |
-| Olivar Almaguer Dana | | | |
+| Oliva Almaguer Dana | | | |
 | Martínez Villanueva Ramses Justo Rashid | 5 | | |
 | **Total** | | **26** | **100 %** |
 

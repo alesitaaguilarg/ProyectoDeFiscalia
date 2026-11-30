@@ -35,7 +35,7 @@ El equipo trabaja con una **metodología ágil basada en Scrum, adaptada** a un 
 | Medina Pacheco Andrea Ruby | Business Analyst (Product Owner) | Comunicación con el cliente, redacción y revisión de la introducción y ficha del documento de requisitos. |
 | Aguilar Gurubel Alejandra | Software Architect | Requisitos no funcionales de mantenibilidad y portabilidad. |
 | Angulo Espadas Ana Valentina | UI/UX Designer | Formato de los requisitos funcionales y su vínculo con los requisitos específicos. |
-| Olivar Almaguer Dana | Software Tester | Video de la presentación del avance. |
+| Oliva Almaguer Dana | Software Tester | Video de la presentación del avance. |
 | Martínez Villanueva Ramses Justo Rashid | Technical Writer | Corrección y redacción de los requisitos específicos. |
 
 ## Planeación del Sprint 1 — Análisis y definición de requisitos

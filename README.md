@@ -12,7 +12,7 @@ El **SEDFGEY** es una aplicación web para evaluar y dar seguimiento al desempe�
 | Medina Pacheco Andrea Ruby | Business Analyst |
 | Aguilar Gurubel Alejandra | Software Architect |
 | Angulo Espadas Ana Valentina | UI/UX Designer |
-| Olivar Almaguer Dana | Software Tester |
+| Oliva Almaguer Dana | Software Tester |
 | Martínez Villanueva Ramses Justo Rashid | Technical Writer |
 
 Los datos de contacto y responsabilidades están en la [introducción de la ERS](Primera%20Entrega/Requerimientos/01-introduccion.md#13-personal-involucrado).
