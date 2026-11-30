@@ -57,7 +57,7 @@ El producto a desarrollar es un sistema de evaluación del desempeño laboral de
 
 | Campo    | Detalle   |
 | --------| ------ |
-| Nombre                  | Olivar Almaguer Dana   |
+| Nombre                  | Oliva Almaguer Dana   |
 | Rol    | Software Tester      |
 | Categoría profesional   | Estudiante de Ingeniería de Software   |
 | Responsabilidades       | Prueba el sistema, identifica errores y verifica que cumpla con los requisitos establecidos. |
