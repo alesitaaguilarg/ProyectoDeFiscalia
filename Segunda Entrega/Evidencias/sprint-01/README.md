@@ -1,15 +1,15 @@
 # Sprint 01 - Análisis y definición de requerimientos
 
 ### Objetivo
-Establecer los requerimientos iniciales del sistema SEDFGEY y definir el alcance generral del proyecto.
+Establecer los requerimientos iniciales del sistema SEDFGEY y definir el alcance general del proyecto.
 
 ### Actividades realizadas
 - Identificación y elaboración de requerimientos base del sistema.
-- Elaboraión inicial de la documentación de requerimientos.
-- Reunión mediante videollamada para revisar y discutir la propuesta inial.
+- Elaboración inicial de la documentación de requerimientos.
+- Reunión mediante videollamada para revisar y discutir la propuesta inicial.
 - Revisión de los requerimientos establecidos.
 - Modificación de algunos requerimientos.
-- Ajuste del alcance del proyecto para delimitar las fucionalidades a desarrollar.
+- Ajuste del alcance del proyecto para delimitar las funcionalidades a desarrollar.
 
 ### Resultados obtenidos
 - Requerimientos revisados y ajustados

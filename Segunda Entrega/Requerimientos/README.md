@@ -1,20 +1,26 @@
-# Requisitos del Proyecto
+# Requerimientos — Segunda entrega
 
-En esta carpeta se almacenan los artefactos de especificación, análisis y validación de requerimientos del **Sistema de Evaluación del Desempeño (SEDFGEY)**, actualizados para la segunda entrega.
+Artefactos de especificación de requisitos del **SEDFGEY**, actualizados para la segunda entrega.
 
-## Mejoras Realizadas en esta Entrega
-* **Evolución y Claridad:** Se reorganizaron los Requisitos Funcionales (RF) y No Funcionales (RNF) para reflejar con mayor precisión los procesos de evaluación de la Fiscalía y las necesidades de los distintos roles de usuario.
-* **Priorización Alineada al Negocio:** Se clasificaron los requerimientos según su criticidad y valor para los objetivos principales del producto.
-* **Refinamiento de Artefactos:** Se detallaron las Historias de Usuario incorporando **criterios de aceptación** verificables, y se ampliaron los Casos de Uso contemplando **flujos alternativos y excepciones**, acompañados de su respectivo diagrama resumen.
+## Evolución de los requisitos respecto a la primera entrega
 
-## Estructura de Artefactos
+| Aspecto | Primera entrega | Segunda entrega |
+| :--- | :--- | :--- |
+| **Requisitos funcionales** | 20 requisitos específicos (RE) y 12 RF con reglas repetidas entre sí. | 9 RF agrupados por proceso del cliente (usuarios, acceso, evaluación, autoevaluación, periodo, almacenamiento, resultados, reportes y credenciales). Ver la [relación con la primera entrega](05-requisitos-funcionales.md#relación-con-la-primera-entrega). |
+| **Requisitos no funcionales** | Solo mantenibilidad y portabilidad, en texto narrativo. | 11 RNF identificados (RNF 01 – RNF 11) con categoría y métrica de verificación. |
+| **Priorización** | Solo una etiqueta de prioridad por requisito. | Técnica MoSCoW con dependencias y fases de implementación alineadas a los objetivos del producto. |
+| **Historias de usuario** | Una historia por RE, sin criterios de aceptación. | Una historia por RF con criterios de aceptación y excepciones. |
+| **Casos de uso** | Archivo vacío. | Diagrama de casos de uso y especificación de 9 casos con flujos alternos y excepciones. |
+| **Numeración** | RE, RF y RNF independientes. | RF, HU y CU comparten número (RF 03 ↔ HU 03 ↔ CU 03). |
 
-| Archivo | Descripción Detallada |
+## Contenido
+
+| Archivo | Descripción |
 | :--- | :--- |
-| [**01-introduccion.md**](./01-introduccion.md) | Propósito del documento, alcance del producto, definiciones, acrónimos y visión general del sistema. |
-| [**02-descripcion-general.md**](./02-descripcion-general.md) | Perspectiva del producto, funciones principales, perfiles de usuario (evaluadores, evaluados, administradores), restricciones y suposiciones. |
-| [**05-requisitos-funcionales.md**](./05-requisitos-funcionales.md) | Especificación estructurada de los Requisitos Funcionales (RF) que el sistema debe ejecutar. |
-| [**06-requisitos-no-funcionales.md**](./06-requisitos-no-funcionales.md) | Especificación de atributos de calidad: seguridad, rendimiento, usabilidad y mantenibilidad (RNF). |
-| [**07-priorización-requisitos.md**](./07-priorización-requisitos.md) | Matriz de priorización de requisitos basada en su urgencia, dependencia e impacto en el sistema. |
-| [**casos-de-uso.md**](./casos-de-uso.md) | Especificación detallada de Casos de Uso (actores, precondiciones, flujo principal, flujos de excepción) y Diagrama de Casos de Uso. |
-| [**historias-de-usuario.md**](./historias-de-usuario.md) | Historias de usuario redactadas bajo el estándar ágil junto con sus escenarios y criterios de aceptación. |
+| [01-introduccion.md](01-introduccion.md) | Propósito, alcance, definiciones y personal involucrado (sin cambios respecto a la primera entrega). |
+| [02-descripcion-general.md](02-descripcion-general.md) | Perspectiva del producto, usuarios, restricciones y suposiciones (sin cambios respecto a la primera entrega). |
+| [05-requisitos-funcionales.md](05-requisitos-funcionales.md) | RF 01 – RF 09 con entradas, validaciones y salidas. |
+| [06-requisitos-no-funcionales.md](06-requisitos-no-funcionales.md) | RNF 01 – RNF 11 con categoría y métrica. |
+| [07-priorizacion-requisitos.md](07-priorizacion-requisitos.md) | Priorización MoSCoW y fases de implementación. |
+| [historias-de-usuario.md](historias-de-usuario.md) | HU 01 – HU 09 con criterios de aceptación y excepciones. |
+| [casos-de-uso.md](casos-de-uso.md) | Diagrama de casos de uso y especificación de CU 01 – CU 09. |

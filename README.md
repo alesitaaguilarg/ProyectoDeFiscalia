@@ -1,21 +1,33 @@
 # Sistema de Evaluación del Desempeño de la Fiscalía General del Estado de Yucatán (SEDFGEY)
 
-## Equipo 4 - Programación Orientada a Objetos
+## Equipo 4 — Programación Orientada a Objetos
 
 ## Segunda entrega
 
-### Descripción
-
-Aquí se encuentra los documentos producidos para la [Segunda Entrega](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega)
-
-## Estructura de la rama
-
-## Estructura del Repositorio - Segunda Entrega
+Esta rama contiene los entregables de la **segunda entrega**: requisitos refinados, diseño orientado a objetos y la capa Modelo del patrón MVC en Java.
 
 | Carpeta | Descripción |
 | :--- | :--- |
-| [**`Competencias`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega/Competencias) | Almacena la documentación, evidencias o registros orientados a evaluar las habilidades, competencias o criterios académicos y profesionales del equipo en el desarrollo del proyecto. |
-| [**`Diseño`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega/Dise%C3%B1o) | Contiene los artefactos de modelado de software del sistema, tales como el diagrama de clases (DC), la matriz de trazabilidad y correspondencia con los requisitos (RF/RNF), y la estructura arquitectónica (patrón MVC). |
-| [**`Presentación`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega/Presentaci%C3%B3n) | Aquí se encuentra el video comparando los avances entre la primera y segunda entrega, así como las diapositivas utilizadas en el video. |
-| [**`Proceso`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega/Proceso) | Documenta el seguimiento metodológico, bitácoras de avance y la gestión de entregas del equipo. |
-| [**`Requerimientos`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Segunda-Entrega/Segunda%20Entrega/Requerimientos) | Contiene la documentación formal y detallada de los requerimientos del sistema, incluyendo los Requisitos Funcionales (RF), los Requisitos No Funcionales (RNF) y su prioridad. |
+| [`Segunda Entrega/`](Segunda%20Entrega/README.md) | Documentación organizada por criterio de la lista de cotejo (índice completo en su README). |
+| [`src/main/java/modelo`](src/main/java/modelo) | Clases del modelo en Java. |
+| [`pom.xml`](pom.xml) | Configuración de Maven (Java 21). |
+
+### Contenido de `Segunda Entrega/`
+
+| Carpeta | Descripción |
+| :--- | :--- |
+| [Producto](Segunda%20Entrega/Producto/README.md) | Evolución del producto entre la primera y la segunda entrega. |
+| [Requerimientos](Segunda%20Entrega/Requerimientos/README.md) | RF, RNF con métricas, priorización MoSCoW, historias de usuario y casos de uso con diagrama. |
+| [Diseño](Segunda%20Entrega/Dise%C3%B1o/README.md) | Diagrama de clases, correspondencia con requisitos y uso de MVC. |
+| [Proceso](Segunda%20Entrega/Proceso/README.md) | Sprints, bitácoras, herramientas de seguimiento y métrica de contribución. |
+| [Evidencias](Segunda%20Entrega/Evidencias/README.md) | Capturas por sprint. |
+| [Presentación](Segunda%20Entrega/Presentaci%C3%B3n/README.md) | Diapositivas, guion y video. |
+| [Competencias](Segunda%20Entrega/Competencias/README.md) | Competencias genéricas y específicas. |
+
+### Otras entregas
+
+| Rama | Contenido |
+| :--- | :--- |
+| `Primera-Entrega` | Análisis y especificación de requisitos. |
+| `Segunda-Entrega` | Diseño e inicio del desarrollo (esta rama). |
+| `Tercera-Entrega` | Implementación MVC completa, base de datos y verificación. |

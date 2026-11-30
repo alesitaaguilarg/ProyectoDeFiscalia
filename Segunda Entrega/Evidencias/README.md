@@ -1,14 +1,10 @@
-## Registro de evidencias del proyecto SEDFGEY
+# Evidencias
 
-### Objetivo
-Documentar y mantener un registro de las actividades, avanes y entregables realizados durante el desarrollo del proyecto SEDFGEY.
+Registro gráfico de las actividades del proyecto, organizado por periodo.
 
-### Organización
-Las evidencias se organizan por sprint, el cual, nos permite identificar las actividades realizadas, los resultados obtenidos y los entregables correspondientes.
+| Carpeta | Periodo | Contenido | Estado |
+| :--- | :--- | :--- | :--- |
+| [sprint-01](sprint-01/README.md) | Septiembre de 2026 (primera entrega) | Antecedente: análisis y definición de requisitos con el cliente. | Completado |
+| [sprint-02](sprint-02/README.md) | Octubre de 2026 (segunda entrega) | Organización del repositorio e inicio del desarrollo. | Completado |
 
-### Registro de sprints
-
-| Sprint | Periodo | Estado |
-|------|--|-|
-| Análisis y definición de requerimientos | més de septiembre|Completado |
-|0rganización e inicio del desarrollo | més de octubre | En proceso|
+Las evidencias del tablero de tareas, las ramas y la comunicación del equipo están en [Competencias/imagenes](../Competencias/imagenes).

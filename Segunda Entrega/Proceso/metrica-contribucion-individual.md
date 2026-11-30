@@ -1,4 +1,4 @@
-## Métrica de contribución individual
+# Métrica de contribución individual
 
 Cada tarea tiene un valor de **1, 2 o 3 puntos** según su complejidad. Cada integrante que participa en una tarea recibe los puntos completos de esa tarea. Al final se suman los puntos de todos y se calcula el porcentaje de cada quien (puntos de la persona ÷ total de puntos).
 
@@ -33,3 +33,15 @@ Cada tarea tiene un valor de **1, 2 o 3 puntos** según su complejidad. Cada int
 | Alejandra A. | 4, 5, 11 | 7 | 16.67% |
 | Rashid M. | 3, 14, 15 | 7 | 16.67% |
 | **Total** | | **42** | **100%** |
+
+### Evidencia
+
+Cada tarea corresponde a un issue del tablero de GitHub Projects ([captura](../Competencias/imagenes/sprint.png)) y a commits o *pull requests* en la rama `Segunda-Entrega` ([evidencias del sprint 02](../Evidencias/sprint-02/README.md)).
+
+### Notas de revisión
+
+> **Pendiente de confirmar por el equipo:** algunos responsables no coinciden con la [descripción del proceso](descripcion-del-proceso.md):
+> - Tarea 2 (Reorganizar requisitos): aquí aparece solo Valentina A.; en la descripción del proceso, Alejandra y Ana Valentina.
+> - Tarea 13 (Competencias específicas): aquí aparece Dana O.; en la descripción del proceso, Andrea y Ramses.
+>
+> Si se corrigen los responsables, deben recalcularse los puntos y porcentajes.

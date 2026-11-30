@@ -1,10 +1,9 @@
-# Competencias Desarrolladas
+# Competencias
 
-En esta sección se documenta y argumenta cómo las actividades técnicas y colaborativas realizadas durante el desarrollo de **SEDFGEY** promueven las competencias del perfil de Ingeniería de Software.
+Argumentación de cómo las actividades de la segunda entrega promueven las competencias del perfil de Ingeniería de Software.
 
-## Contenido
-
-| Categoría | Descripción del Enfoque |
+| Archivo | Contenido |
 | :--- | :--- |
-| **Competencias Genéricas** | Argumentación de habilidades transversales (trabajo colaborativo mediante Git/GitHub, comunicación efectiva, autogestión, resolución de problemas y cumplimiento de plazos) evidenciadas en el proyecto. |
-| **Competencias Específicas** | Argumentación de habilidades técnicas de Ingeniería de Software (análisis y refinamiento de requisitos, modelado orientado a objetos en UML, aplicación del patrón MVC y gestión de versiones) aplicadas al producto. |
+| [competencias-genericas.md](competencias-genericas.md) | Trabajo colaborativo, comunicación, planificación, resolución de problemas, responsabilidad y ética, con evidencias. |
+| [competencias-especificas.md](competencias-especificas.md) | Relación con las 4 competencias de egreso: desarrollo, mantenimiento, administración de procesos e innovación. |
+| [imagenes](imagenes) | Capturas del tablero de tareas, las ramas y la comunicación del equipo. |

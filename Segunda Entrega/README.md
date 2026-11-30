@@ -1,28 +1,31 @@
-# Segunda entrega
+# Segunda entrega — Diseño e inicio del desarrollo
 
-## Descripción
+Entregables de la segunda fase del **SEDFGEY**, organizados según los criterios de la lista de cotejo.
 
-Esta carpeta contiene todos los entregables y avances de nuestro proyecto, un Sistema de Evaluación que busca medir y dar seguimiento al desempeño laboral de los servidores públicos de la institución.
+| Criterio | Indicador | Evidencia |
+| :--- | :--- | :--- |
+| **Producto** | Evolución del producto | [Producto/evolucion-del-producto.md](Producto/evolucion-del-producto.md) |
+| **Requisitos** | Evolución de requisitos (RF/RNF y priorización) | [Requerimientos/README.md](Requerimientos/README.md), [RF](Requerimientos/05-requisitos-funcionales.md), [RNF](Requerimientos/06-requisitos-no-funcionales.md), [Priorización](Requerimientos/07-priorizacion-requisitos.md) |
+| | Refinamiento de artefactos (historias, casos de uso y diagrama) | [Historias de usuario](Requerimientos/historias-de-usuario.md), [Casos de uso y diagrama](Requerimientos/casos-de-uso.md) |
+| **Diseño** | Proceso de abstracción | [Diseño/diagrama-de-clases.md](Diseño/diagrama-de-clases.md) |
+| | Correspondencia con los RF/RNF | [Diseño/correspondencia-requisitos.md](Diseño/correspondencia-requisitos.md) |
+| | Uso de MVC | [Diseño/uso-de-mvc.md](Diseño/uso-de-mvc.md), [`src/main/java/modelo`](../src/main/java/modelo) |
+| **Proceso** | Descripción del proceso | [Proceso/descripcion-del-proceso.md](Proceso/descripcion-del-proceso.md) |
+| | Gestión del proceso | [Proceso/gestion-del-proceso.md](Proceso/gestion-del-proceso.md), [Proceso/README.md](Proceso/README.md#herramientas-de-seguimiento) |
+| | Métrica de contribución individual | [Proceso/metrica-contribucion-individual.md](Proceso/metrica-contribucion-individual.md) |
+| | Organización y documentación del repositorio | Rama `Segunda-Entrega`, este README y [Evidencias](Evidencias/README.md) |
+| **Presentación del avance** | Formato, ritmo y lenguaje | [Presentación](Presentación/README.md) |
+| **Competencias** | Genéricas y específicas | [Competencias](Competencias/README.md) |
 
-## Composición de la carpeta
+## Estructura de la carpeta
 
-### Competencias
-- [Competencias Específicas]()
-- [Competencias Genéricas] ()
-
-### Diseño
-- [Correspondencia del DC con los requisitos](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Dise%C3%B1o/Correspondencia_Requisitos.md)
-- [Diagrama de Clases](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Dise%C3%B1o/Diagrama-de-clases.md)
-
-### Presentación
-
-
-### Proceso
-
-
-### Requerimientos
-- [Casos de Uso](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Requerimientos/casos-de-uso.md)
-- [Historias de Usuario](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Requerimientos/historias-de-usuario.md)
-- [Requisitos Funcionales](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Requerimientos/05-requisitos-funcionales.md)
-- [Requisitos No Funcionales](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Requerimientos/06-requisitos-no-funcionales.md)
-- [Priorización de Requisitos](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Segunda-Entrega/Segunda%20Entrega/Requerimientos/07-priorizaci%C3%B3n-requisitos.md)
+```
+Segunda Entrega/
+├── Producto/          Evolución del producto
+├── Requerimientos/    RF, RNF, priorización, historias de usuario y casos de uso
+├── Diseño/            Diagrama de clases, correspondencia con requisitos y uso de MVC
+├── Proceso/           Sprints, bitácoras y métrica de contribución
+├── Evidencias/        Capturas por sprint
+├── Presentación/      Diapositivas, guion y video
+└── Competencias/      Competencias genéricas y específicas
+```
