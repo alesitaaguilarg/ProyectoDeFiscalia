@@ -28,12 +28,14 @@
             <!-- Lado derecho: Formulario -->
             <div class="col-md-6 p-5 d-flex flex-column justify-content-center align-items-center">
                 <h4 class="mb-4 text-secondary fw-bold">Iniciar sesión</h4>
-                <form class="w-75">
+                <form class="w-75" method="post" th:action="@{/login}">
+                    <div th:if="${error}" class="alert alert-danger py-2 small" th:text="${error}"></div>
+                    <div th:if="${mensaje}" class="alert alert-success py-2 small" th:text="${mensaje}"></div>
                     <div class="mb-3">
-                        <input type="text" class="form-control bg-light" placeholder="RFC del empleado" required>
+                        <input type="text" name="rfc" class="form-control bg-light" placeholder="RFC del empleado" required>
                     </div>
                     <div class="mb-3">
-                        <input type="password" class="form-control bg-light" placeholder="Contraseña" required>
+                        <input type="password" name="contrasena" class="form-control bg-light" placeholder="Contraseña" required>
                     </div>
                     <div class="text-center mb-4">
                         <a href="#" class="text-decoration-none small text-info">¿Olvidaste tu contraseña?</a>

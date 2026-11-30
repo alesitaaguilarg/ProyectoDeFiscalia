@@ -1,33 +1,46 @@
 # Sistema de Evaluación del Desempeño de la Fiscalía General del Estado de Yucatán (SEDFGEY)
 
-## Equipo 4 - Programación Orientada a Objetos
+## Equipo 4 — Programación Orientada a Objetos
 
-## Tercera Entrega
+## Tercera entrega
 
-### Descripción
+Esta rama contiene la versión final del sistema: código en Java bajo el patrón **Modelo–Vista–Controlador** con base de datos MySQL, pruebas automatizadas y la documentación final.
 
-En esta rama se concentra la integración del código fuente del sistema desarrollado en Java bajo el patrón Modelo-Vista-Controlador (MVC), junto con la documentación actualizada, esquemas de base de datos, evidencias y artefactos de seguimiento producidos para la **Tercera Entrega**.
-
----
-
-## Estructura del Repositorio - Tercera Entrega
-
-### Código Fuente y Configuración (Raíz)
+### Código fuente
 
 | Elemento | Descripción |
 | :--- | :--- |
-| [**`src/main/java`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/src/main/java) | Contiene el código fuente del proyecto en Java organizado bajo la arquitectura MVC (paquetes de modelos, controladores, vistas y conexión a base de datos). |
-| [**`pom.xml`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/blob/Tercera-Entrega/pom.xml) | Archivo de configuración de Apache Maven con las dependencias, plugins y parámetros de compilación del proyecto. |
+| [`src/main/java/modelo`](src/main/java/modelo) | Entidades JPA del dominio. |
+| [`src/main/java/vista`](src/main/java/vista) + [`templates`](src/main/resources/templates) | Vista de inicio de sesión. |
+| [`src/main/java/controlador`](src/main/java/controlador) | Validaciones de negocio (usuarios, evaluaciones, periodo, reportes). |
+| [`src/main/java/repositorio`](src/main/java/repositorio) | Acceso a datos con Spring Data JPA. |
+| [`src/test/java`](src/test/java) | 21 pruebas automatizadas (JUnit 5). |
+| [`pom.xml`](pom.xml) | Maven, Java 21, Spring Boot 3. |
 
-### Documentación y Artefactos (`Segunda Entrega`)
+Para compilar y probar:
 
-> *Nota: La carpeta conserva el directorio base donde se han ido integrando y actualizando los artefactos documentales y de diseño del sistema.*
+```bash
+mvn test
+```
+
+### Documentación
+
+Toda la documentación está en [`Tercera Entrega/`](Tercera%20Entrega/README.md), organizada por criterio de la lista de cotejo:
 
 | Carpeta | Descripción |
 | :--- | :--- |
-| [**`Competencias`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Competencias) | Almacena la documentación y registros orientados a evaluar las competencias académicas y profesionales del equipo en el desarrollo del proyecto. |
-| [**`Diseño`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Dise%C3%B1o) | Contiene los artefactos de modelado del sistema, incluyendo el diagrama de clases (DC), el esquema de base de datos (`.md` y `.sql`) y la estructura arquitectónica MVC. |
-| [**`Evidencias`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Evidencias) | Reúne las evidencias gráficas y registros de respaldo del desarrollo, pruebas y actividades realizadas por el equipo. |
-| [**`Presentación`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Presentaci%C3%B3n) | Contiene el enlace al video de presentación de avances del proyecto y las diapositivas de apoyo utilizadas. |
-| [**`Proceso`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Proceso) | Documenta el seguimiento metodológico ágil, incluyendo las bitácoras de los Sprints (Sprint 1 y Sprint 2) y la gestión de entregas. |
-| [**`Requerimientos`**](https://github.com/alesitaaguilarg/ProyectoDeFiscalia/tree/Tercera-Entrega/Segunda%20Entrega/Requerimientos) | Contiene la especificación de Requisitos Funcionales (RF), Requisitos No Funcionales (RNF) y la tabla de trazabilidad vinculada a las clases del sistema. |
+| [Producto](Tercera%20Entrega/Producto/README.md) | Evolución del producto en las tres entregas. |
+| [Requerimientos](Tercera%20Entrega/Requerimientos/README.md) | RF y RNF finales, priorización, historias de usuario y diagrama de casos de uso final. |
+| [Diseño](Tercera%20Entrega/Dise%C3%B1o/README.md) | Diagrama de clases v2, esquema de BD, uso de MVC y verificación de requisitos. |
+| [Proceso](Tercera%20Entrega/Proceso/README.md) | Sprints, bitácoras y métrica de contribución del proyecto completo. |
+| [Evidencias](Tercera%20Entrega/Evidencias/README.md) | Capturas por periodo. |
+| [Presentación](Tercera%20Entrega/Presentaci%C3%B3n/README.md) | Material de la presentación final. |
+| [Reflexión](Tercera%20Entrega/Reflexi%C3%B3n/README.md) | Competencias y áreas de mejora. |
+
+### Ramas por entrega
+
+| Rama | Contenido |
+| :--- | :--- |
+| `Primera-Entrega` | Análisis y especificación de requisitos. |
+| `Segunda-Entrega` | Diseño e inicio del desarrollo (capa Modelo). |
+| `Tercera-Entrega` | Implementación MVC, base de datos y verificación (esta rama). |
