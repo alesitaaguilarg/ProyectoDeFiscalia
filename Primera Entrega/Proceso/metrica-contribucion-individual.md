@@ -1,61 +1,39 @@
-# Métrica de contribución individual
+## Métrica de contribución individual (1ª entrega)
 
-## Definición de la métrica
+Cada tarea tiene un valor de **1, 2 o 3 puntos** según su complejidad. Cada integrante que participa en una tarea recibe los puntos completos de esa tarea. Al final se suman los puntos de todos y se calcula el porcentaje de cada quien (puntos de la persona ÷ total de puntos).
 
-La entrega completa equivale al **100 %**. Cada tarea recibe un valor según su complejidad:
+### Tareas y puntos
 
-| Puntos | Complejidad | Ejemplo |
-|:-:|---|---|
-| 1 | Baja: ajuste o revisión puntual | Revisar una sección, configurar un archivo |
-| 2 | Media: redacción de una sección completa | Requisitos no funcionales, historias de usuario |
-| 3 | Alta: artefacto extenso o que requiere análisis | Requisitos específicos/funcionales, casos de uso, video |
+| No. | Tarea | Puntos | Contribuidores |
+|---|---|---|---|
+| 1 | Descripción del producto (objetivo, alcances y limitaciones) | 2 | Andrea |
+| 2 | Propuesta de valor (diferencia frente a productos existentes y necesidad identificada) | 2 | Andrea |
+| 3 | Requisitos funcionales (RF) con sus descripciones | 3 | Naomy A. |
+| 4 | Requisitos no funcionales (RNF), con forma de verificarlos y su categoría | 2 | Naomy A. |
+| 5 | Priorización de requisitos (método y análisis de factibilidad) | 2 | Naomy A. |
+| 6 | Historias de usuario con criterios de aceptación | 3 | Dana O., Andrea |
+| 7 | Diagrama de casos de uso | 2 | Dana O. |
+| 8 | Diagrama de clases inicial (relaciones y tipos de asociación) | 3 | Valentina A. |
+| 9 | Verificación de la correspondencia entre clases y requisitos | 2 | Valentina A. |
+| 10 | Descripción del proceso (organización del equipo, roles y metodología) | 2 | Valentina A. |
+| 11 | Bitácoras de reuniones (gestión del proceso) | 2 | Dana O. |
+| 12 | Métrica de contribución individual | 2 | Alejandra A. |
+| 13 | Organización y documentación del repositorio | 2 | Alejandra A. |
+| 14 | Guion de la presentación | 2 | Rashid M. |
+| 15 | Diapositivas y recursos visuales de la presentación | 3 | Alejandra A. |
+| 16 | Grabación y edición de la presentación (5 minutos) | 2 | Rashid M. |
+| 17 | Competencias genéricas | 1 | Rashid M. |
+| 18 | Competencias específicas | 1 | Rashid M. |
+| 19 | Revisión final de la rúbrica y URLs de evidencia | 1 | Rashid M. |
 
-Si varias personas comparten una tarea, sus puntos se **dividen en partes iguales**.
+### Resultado
 
-**Contribución (%) = puntos del integrante ÷ puntos totales de la entrega × 100**
-
-Cada tarea debe tener una **evidencia verificable**: un commit, un *pull request* o un archivo en las carpetas de evidencias.
-
-## Tareas, puntos y evidencias
-
-| # | Tarea | Puntos | Responsable(s) | Evidencia |
-|---|---|:-:|---|---|
-| 1 | Crear repositorio y proyecto Maven | 1 | Naomy | Commits `620e514`, `9d894f4` |
-| 2 | Primera versión de la ERS (Word) | 3 | *Por validar* | Documento "Requerimientos POO" (autora de la ficha: Andrea) |
-| 3 | Conducir la revisión de requisitos con el cliente | 2 | Andrea | [Videollamada](../Evidencias/sprint-01/imagenes/Videollamada.png) |
-| 4 | Migrar la ERS a Markdown por secciones | 2 | Naomy | Commit `ae1e4e1` |
-| 5 | Corregir los requisitos específicos | 3 | Ramses | PR #1, `deb862f` |
-| 6 | Reformatear los RF y vincularlos con los RE | 3 | Ana Valentina | PR #2, `777f6e5` |
-| 7 | Renombrar RF → RE | 1 | Naomy | PR #3, `0cdaa51` |
-| 8 | Historias de usuario | 2 | Naomy | PR #4, `723eeed` |
-| 9 | RNF de mantenibilidad y portabilidad | 2 | Alejandra | PR #5, `93ebc12` |
-| 10 | Revisión de la introducción | 1 | Andrea | PR #6, `7ff306e` |
-| 11 | Presentación (diapositivas PDF) | 2 | *Por validar* | [PDF](../Presentación/README.md) |
-| 12 | Grabación y edición del video | 3 | *Por validar* (video alojado en la cuenta de Dana) | [Video](../Presentación/README.md) |
-| 13 | README y organización del repositorio | 1 | Naomy | PR #7, `420b064` |
-
-## Resultado
-
-> **Pendiente de validar por el equipo.** Las tareas 2, 11 y 12 no tienen un responsable comprobable en el repositorio. El porcentaje final debe calcularse cuando el equipo confirme quién las realizó, para que la métrica refleje el trabajo real de cada integrante.
-
-| Integrante | Tareas | Puntos | Contribución |
-|---|---|:-:|:-:|
-| Alférez Canché Naomy Jackelyn | 1, 4, 7, 8, 13 | | |
-| Medina Pacheco Andrea Ruby | 3, 10 | | |
-| Aguilar Gurubel Alejandra | 9 | | |
-| Angulo Espadas Ana Valentina | 6 | | |
-| Oliva Almaguer Dana | | | |
-| Martínez Villanueva Ramses Justo Rashid | 5 | | |
-| **Total** | | **26** | **100 %** |
-
-## Evidencia complementaria: commits por autor en la rama `Primera-Entrega`
-
-Datos obtenidos con `git log --no-merges --format='%an' | sort | uniq -c`. Los commits miden actividad en el repositorio, no el esfuerzo total, por eso se usan como evidencia y no como métrica.
-
-| Autor en Git | Integrante | Commits (sin merges) |
-|---|---|:-:|
-| NaomyAlferez | Naomy | 7 |
-| RamsesMartínez | Ramses | 1 |
-| Vlaae | Ana Valentina | 1 |
-| Alejandra Aguilar | Alejandra | 1 |
-| iRubys | Andrea | 1 |
+| Integrante | Tareas | Puntos | Porcentaje |
+|---|---|---|---|
+| Naomy A. | 3, 4, 5 | 7 | 16.67% |
+| Dana O. | 6, 7, 11 | 7 | 16.67% |
+| Andrea | 1, 2, 6 | 7 | 16.67% |
+| Valentina A. | 8, 9, 10 | 7 | 16.67% |
+| Alejandra A. | 12, 13, 15 | 7 | 16.67% |
+| Rashid M. | 14, 16, 17, 18, 19 | 7 | 16.67% |
+| **Total** | | **42** | **100%** |
